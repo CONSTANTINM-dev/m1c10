@@ -1,0 +1,11 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.trimAutoWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true
+}
+
+/* Ces réglages vont garantir la cohérence du format du code sur l'intégralité de l'équipe (x4 users) sans que les paramétrages personnels
+n'entre en compte. Ce settings.json garantira qu'à chaque publication de chacun vers le dépôt distant GitHub, celui-ci soit formaté de manière uniforme. */
